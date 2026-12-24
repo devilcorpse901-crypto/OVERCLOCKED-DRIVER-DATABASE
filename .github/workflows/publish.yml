@@ -1,0 +1,29 @@
+name: Validate and publish
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install cryptography jsonschema
+      - run: python validate.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: signed-catalog
+          path: database/
+  publish:
+    needs: validate
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: signed-catalog
+          path: database
+      - run: gh release create "catalog-$GITHUB_RUN_NUMBER" database/* --repo "$GITHUB_REPOSITORY" --generate-notes
+        env:
+          GH_TOKEN: ${{ github.token }}

@@ -1,0 +1,140 @@
+{
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "Id",
+      "Manufacturer",
+      "Class",
+      "Architecture",
+      "Version",
+      "Date",
+      "Url",
+      "OriginalUrl",
+      "Source",
+      "Publisher",
+      "Inf",
+      "Catalog",
+      "Notes",
+      "Sha256",
+      "Size",
+      "MinBuild",
+      "MaxBuild",
+      "Hardware",
+      "Compatible",
+      "Models",
+      "Windows",
+      "Files"
+    ],
+    "properties": {
+      "Id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "Manufacturer": {
+        "type": "string",
+        "minLength": 1
+      },
+      "Class": {
+        "type": "string",
+        "minLength": 1
+      },
+      "Architecture": {
+        "const": "x64"
+      },
+      "Version": {
+        "type": "string",
+        "minLength": 1
+      },
+      "Date": {
+        "type": "string",
+        "minLength": 1
+      },
+      "Url": {
+        "type": "string",
+        "minLength": 1
+      },
+      "OriginalUrl": {
+        "type": "string",
+        "minLength": 1
+      },
+      "Source": {
+        "type": "string",
+        "minLength": 1
+      },
+      "Publisher": {
+        "type": "string",
+        "minLength": 1
+      },
+      "Inf": {
+        "type": "string",
+        "minLength": 1
+      },
+      "Catalog": {
+        "type": "string",
+        "minLength": 1
+      },
+      "Notes": {
+        "type": "string",
+        "minLength": 1
+      },
+      "Sha256": {
+        "type": "string",
+        "pattern": "^[a-fA-F0-9]{64}$"
+      },
+      "Size": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "MinBuild": {
+        "type": "integer",
+        "minimum": 19045
+      },
+      "MaxBuild": {
+        "type": "integer",
+        "minimum": 19045
+      },
+      "Hardware": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1
+      },
+      "Compatible": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 0
+      },
+      "Models": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1
+      },
+      "Windows": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1
+      },
+      "Files": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        },
+        "minItems": 1
+      }
+    }
+  }
+}
