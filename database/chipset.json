@@ -1,1 +1,43 @@
-[]
+[
+  {
+    "Id": "amd-gpio2-2.2.0.137-x64",
+    "Manufacturer": "Advanced Micro Devices, Inc",
+    "Class": "System",
+    "Architecture": "x64",
+    "Version": "2.2.0.137",
+    "Date": "2026-03-22",
+    "Url": "https://catalog.s.download.windowsupdate.com/c/msdownload/update/driver/drvs/2026/06/e9cdcdce-2a63-440e-9572-f7e4473294b7_13130f431fa3b87e837db01596a1b61f320ce7ba.cab",
+    "OriginalUrl": "https://www.catalog.update.microsoft.com/ScopedViewInline.aspx?updateid=5925f514-b235-4e58-bedc-7140ece62c47",
+    "Source": "AMD via Microsoft Update Catalog · 5925f514-b235-4e58-bedc-7140ece62c47, ad49019e-c6e0-470b-adab-a08ad36a58cb and 6ce4c3a2-61b6-4904-8d0f-59166df9be46 · direct Microsoft download only",
+    "Publisher": "Microsoft Windows Hardware Compatibility Publisher",
+    "Inf": "amdgpio2.inf",
+    "Catalog": "amdgpio2.cat",
+    "Notes": "AMD GPIO v2 controller. The INF requests a reboot. Windows 10 22H2 or Windows 11 21H2 and later within the listed build range.",
+    "Sha256": "8EBDAA4687D788DAEA8CE76E3236B221A651BE62E56A3E2563BFD0445DA42A5E",
+    "Size": 45315,
+    "MinBuild": 19045,
+    "MaxBuild": 26200,
+    "Hardware": [
+      "ACPI\\GPIO0010",
+      "ACPI\\AMD0030",
+      "ACPI\\AMDI0030",
+      "ACPI\\AMDI0031"
+    ],
+    "Compatible": [],
+    "Models": [
+      "ACPI\\GPIO0010",
+      "ACPI\\AMD0030",
+      "ACPI\\AMDI0030",
+      "ACPI\\AMDI0031"
+    ],
+    "Windows": [
+      "10",
+      "11"
+    ],
+    "Files": [
+      "amdgpio2.cat",
+      "amdgpio2.inf",
+      "amdgpio2.sys"
+    ]
+  }
+]
